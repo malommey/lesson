@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>miningsession</title>
+</head>
+<style>
+    table {
+        display: block;
+        border-collapse: collapse;
+        margin-left: 550px;
+
+    }
+
+
+    th,
+    td {
+        border: 1px solid black;
+        text-align: center;
+        padding: 25px;
+        padding-left: 40px;
+        color: rgb(7, 144, 7);
+
+    }
+
+
+
+    .test {
+        display: flex;
+        justify-content: center;
+        padding-left: 200px;
+        ;
+        color: rgb(7, 144, 7);
+        font-size: large;
+    }
+
+    .click {
+
+        margin-left: 15px;
+    }
+</style>
+
+
+<body>
+
+    </div>
+
+    <h2 class="test">question and answer</h2>
+
+    <div style="overflow-x:auto">
+        <table id="Miner1">
+            <tr>
+
+                <th>surah</th>
+                <th>question</th>
+                <th>correct_answer</th>
+
+            </tr>
+            <tr>
+                <td>FATIA</td>
+                <td>how many verse is suratul FATIA</td>
+                <td>
+                    <p id="userInput"></p>
+                    <input type="text" name="num" id="input_1" style="margin-bottom: 35px;" required
+                        placeholder="enter answer">
+
+                    <button onclick="submit_1()" id="submit_1" class="click">submit</button><br>
+
+                    <button onclick="correct_A()" id="correct_answer_1" value="">correct_answer</button>
+                </td>
+
+
+
+            </tr>
+
+        </table>
+    </div>
+</body>
+
+<script>
+
+    let correct_1 = 7;
+    let input =  ''
+    let correct_answer_1;
+    let event = 0;
+    let answered = 0
+
+
+
+
+    document.getElementById('submit_1').onclick =
+
+        function submit_1() {
+
+            let enterd_input = document.getElementById('input_1').value;
+            if (input = enterd_input) {  
+              //  input < correct_1
+                document.getElementById('userInput').innerHTML = 'wrong answer';
+
+            }
+            if (input == correct_1) {
+                document.getElementById('userInput').innerHTML = 'correct answer is' + correct_1
+            }
+
+
+
+            if (answered > 0) {
+                document.getElementById('userInput').innerHTML = 'question has been answered'
+            }
+            event = event += 1;
+        }
+
+
+    document.getElementById('correct_answer_1').onclick =
+        function correct_A() {
+
+            if (event < 0); {
+                document.getElementById('userInput').innerHTML = "submit an answer"
+            }
+
+            if (event > 0) {
+                document.getElementById('userInput').innerHTML = 'correct answer is' + correct_1;
+            }
+            answered = answered += 1
+
+        }
+
+</script>
+
+</html>

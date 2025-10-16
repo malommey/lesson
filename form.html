@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration</title>
+    <style>
+        .accIntro {
+            margin-top: 200px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .account_style {
+            background-color: aqua;
+            display: flex;
+            justify-content: center;
+            flex-direction: row;
+            line-height: 30px;
+            color:rgb(7, 144, 7);
+            font-size: large;
+
+        }
+
+        .submit {
+            padding: 2px;
+            display: flex;
+            flex-wrap: wrap;
+            color:rgb(7, 144, 7);
+        }
+    </style>
+</head>
+<section>
+
+    <head>
+        <div class="accIntro">
+            <h1>create account</h1>
+        </div>
+    </head>
+
+    <body class="account_style">
+        <div style=>
+            <form action="/action_page.php" formmethod="post">
+                <label for="name" style="padding-right: 20px;">name</label>
+                <input type="text" name="name" id="name" required autofocus><br>
+
+                <label for="surname">surname</label>
+                <input type="text" name="surname" id="surname" required autofocus><br>
+
+                <label for="email" style="padding-right: 20px;">email</label>
+                <input type="email" name="email" id="email" required autofocus><br>
+
+                <label for="jobtype" style="padding-right: 85px;">job-type</label>
+                <select id="jobtype"><br>
+
+                    <option value="employed">employed</option>
+                    <option value="skilled">skilled</option>
+                </select><br>
+
+                <input type="submit" name="submit" id="submit" class="submit">
+                <a href="./transaction.html" id="submit"></a>
+            </form>
+        </div>
+
+    </body>
+</section>
+
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="keyword" content="HTML CSS Javascript">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lesson website</title>
+    <link rel="stylesheet" href="./flex.css">
+    <style>
+        .readsize {
+            width: 1vw;
+            height: auto;
+            display: inline;
+            font-size: large;
+            color: rgb(7, 144, 7)
+        }
+
+        .tableColor {
+            color: rgb(7, 144, 7);
+
+            background-color: rgb(0, 255, 204);
+
+            tr th {
+                border: 1px solid black;
+            }
+
+            tr th {
+                padding-right: 200px;
+            }
+
+        }
+
+        .welcome {
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+
+        .intro {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+
+            a {
+                color: rgb(7, 144, 7)
+            }
+
+            a:hover {
+                color: rgb(12, 177, 12)
+            }
+
+            a {
+                text-decoration: none;
+            }
+        }
+    </style>
+</head>
+
+<section>
+
+    <body class="tableColor">
+        <center>
+            <div class="welcome">
+
+                <h2>WELCOME TO HAHA MEDIA </h2>
+                <p><b>this media page aim to develop users</b></p>
+
+            </div>
+        </center>
+        <div class="intro">
+            <a href="">
+                <li>introduction to haha media </li>
+            </a>
+            <a href="">
+                <li>when to use your media</li>
+            </a>
+            <a href="">
+                <li>how to use our media</li>
+            </a>
+        </div>
+
+        <div style="margin-top: 50px; margin-left:50px;">
+            <picture>
+                <source media="(max-width:650px)" srcset="500.jpg"> <img src="./image/500.jpg" width="30%" alt="">
+            </picture>
+            <picture>
+                <source media="(max-width:650px)" srcset="500.jpg"> <img src="./image/500.jpg" width="30%" alt="">
+            </picture>
+            <picture>
+                <source media="(max-width:650px)" srcset="500.jpg"> <img src="./image/500.jpg" width="30%" alt="">
+            </picture>
+        </div>
+        <center>
+            <h3 class="tableColor">Nigeria states trends</h3>
+        </center>
+        <center>
+            <table class="tableColor">
+                <tr class="tableColor">
+                    <th>States</th>
+                    <th>projects</th>
+                    <th>videos</th>
+                </tr>
+                <tr>
+                    <td>Abia</td>
+                    <td>Empowerment</td>
+                    <td><img src="./image/500.jpg " width="190px" alt=""></td>
+                </tr>
+                <tr>
+                    <td>Adamawa</td>
+                    <td>State-Farming</td>
+                    <td><img src="./image/500.jpg" width="190px" alt=""></td>
+                </tr>
+            </table>
+        </center>
+</section>
+
+<script>
+   
+</script>
+
+
+</body>
+<footer>
+
+    <center>
+        <h3><a href="./form.html" title="go to Tutorial"> Register on HAHA MEDIA for basic use</a></h3>
+    </center>
+
+    <button onclick="" title="goto nextpage">nextpage</button>
+
+</footer>
+
+</html>

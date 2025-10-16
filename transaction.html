@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transaction</title>
+</head>
+<style>
+    .transaction {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        color: rgb(7, 144, 7);
+
+    }
+
+    .transactionField {
+        border-radius: 5px;
+        margin-right: 200px;
+    }
+
+    .transactionField2 {
+        border-radius: 5px;
+    }
+
+    .Btstyle {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin-top: 20px;
+
+        margin-left: 20px;
+        margin-right: 50px;
+        border-radius: 5px;
+        margin-right: 31px;
+        border-radius: 5px;
+    }
+
+
+
+    .balanceData {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: space-around;
+        border: 1px solid rgb(7, 144, 7);
+        border-radius: 10px;
+    }
+
+
+    .tx {
+        color: rgb(7, 144, 7);
+        margin-top: 60px;
+        border-radius: 7px;
+        text-align: center;
+        line-height: 20px;
+        background-color: aqua;
+
+    }
+</style>
+
+
+<body style="background-color: aqua;">
+    <section>
+        <h2 class="transaction">transaction</h2>
+
+
+        <div class="transaction">
+
+
+            <input type="text" id="addr" name="addr" pattern="A-Z, a-z 0-9" placeholder="service-card address" required
+                class="transactionField">
+
+
+            <input type="text" id="amount" placeholder="5 service-card" readonly class="transactionField2">
+
+            <select name="amount" id="amount">
+                <option value="amount" selected>5</option>
+                <option value="amount">0</option>
+            </select><br>
+
+        </div>
+
+        <div class="Btstyle">
+
+            <input type="button" value="send-card" class="Btstyle">
+
+            <input type="button" value="service-coin" class="Btstyle" id="hahaCoin" onclick="mint()">
+        </div>
+
+
+        <div class="tx">
+            <h2>balance</h2>
+            <div class="balanceData">
+                <table class="balancesheet">
+                    <tr style=" font-size: large;">
+                        <th style="padding-left: 10px;">service-card</th>
+                        <th>daily</th>
+                        <th>service-coin</th>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 15px;">15</td>
+                        <td>3</td>
+                        <td id="showCoin">10</td>
+
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+
+    </section>
+    <script>
+
+        let time = new Date
+        let mintTime = time.getHours(300)
+        console.log(mintTime)
+
+
+        const myDistro = { //obj
+            letMint: 'mm()', //property
+            mintTimeR: '30'
+        }
+
+        document.getElementById('hahaCoin').onclick =
+
+
+            function mm(dd) {
+
+                dd = time - mintTime
+
+
+            }
+        function mint() {
+            mm()
+            mintTime = myDistro.mintTimeR
+            let dd = mintTimeR.toString()
+            console.log(time)
+            console.log(dd)
+        }
+
+
+
+
+
+        /*  for (oncoin = 0; onCoin <= [] || -0 && mintTime == mintTime; onCoin++) {
+ 
+ 
+              console.log(onCoin)
+          }
+          
+                       if (onCoin = 0 || mintTime < mintTime) {
+                              let soon = 'coin coming soon'
+                              noCoin = soon
+                              console.log(soon)
+          
+          
+                          }
+          */
+
+
+
+        document.getElementById('showCoin').innerText = mintTime
+
+
+
+        //     const saver = document.getElementById('showCoin').innerHTML = [oncoin, noCoin];
+        //    let ansa = saver[1]
+
+
+    </script>
+
+</body>
+
+</html>
